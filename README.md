@@ -2,9 +2,7 @@
 
 This dark theme pairs the Horizon palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![High Tide, Cable Car, Flamingos, Badlands](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![High Tide, Cable Car, Flamingos, Badlands](screenshots/gallery.webp)
 
 ## Install
 
